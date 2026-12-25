@@ -141,7 +141,7 @@ I enjoy designing AI systems, developing autonomous agents, and turning ideas in
 
 I'm always interested in collaborating on **AI**, **LLMs**, **Agentic AI**, and **Open Source** projects.
 
-📧 **nja75753@gmail.com**
+📧 **abdelrahmaneslamomar@gmail.com**
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=120&section=footer)
 
